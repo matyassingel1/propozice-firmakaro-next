@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[82726,["/propozice-firmakaro-next/_next/static/chunks/0dmgf_thchnmg.js","/propozice-firmakaro-next/_next/static/chunks/0ea0d52gis1v_.js"],"ClientPageRoot"]
+3:I[24451,["/propozice-firmakaro-next/_next/static/chunks/0dmgf_thchnmg.js","/propozice-firmakaro-next/_next/static/chunks/0ea0d52gis1v_.js","/propozice-firmakaro-next/_next/static/chunks/0_czuo1k8n.y8.js","/propozice-firmakaro-next/_next/static/chunks/07igoheseamhl.js"],"default"]
+6:I[29135,["/propozice-firmakaro-next/_next/static/chunks/0dmgf_thchnmg.js","/propozice-firmakaro-next/_next/static/chunks/0ea0d52gis1v_.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-firmakaro-next/_next/static/chunks/0_czuo1k8n.y8.js","async":true}],["$","script","script-1",{"src":"/propozice-firmakaro-next/_next/static/chunks/07igoheseamhl.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0alXkPmu3UdPsPizLSeu8"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
